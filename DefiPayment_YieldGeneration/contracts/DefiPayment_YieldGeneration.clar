@@ -282,7 +282,6 @@
     )
   )
 )
-
 (define-public (compound-yield)
   (let (
     (current-yield (get-user-yield-earned tx-sender))
