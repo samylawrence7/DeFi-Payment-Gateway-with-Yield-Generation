@@ -254,7 +254,6 @@
     (ok net-amount)
   )
 )
-
 ;; Yield Generation Functions
 (define-public (claim-yield)
   (let (
