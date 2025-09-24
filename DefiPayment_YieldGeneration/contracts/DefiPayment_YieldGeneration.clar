@@ -305,7 +305,6 @@
     )
   )
 )
-
 ;; Yield Pool Functions
 (define-public (create-yield-pool (pool-name (string-ascii 50)) (pool-yield-rate uint) (min-deposit uint))
   (begin
