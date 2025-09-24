@@ -433,7 +433,6 @@
     (ok yield-amount)
   )
 )
-
 ;; Merchant Functions
 (define-public (register-merchant (fee-rate uint) (auto-withdraw bool))
   (begin
