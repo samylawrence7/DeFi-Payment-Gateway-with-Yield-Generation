@@ -367,7 +367,6 @@
     (ok amount)
   )
 )
-
 (define-public (withdraw-from-pool (pool-name (string-ascii 50)) (amount uint))
   (let (
     (deposit-record (unwrap! (get-user-pool-deposit tx-sender pool-name) ERR-PAYMENT-NOT-FOUND))
