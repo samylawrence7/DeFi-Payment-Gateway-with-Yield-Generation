@@ -583,7 +583,6 @@
     (ok true)
   )
 )
-
 ;; Initialize default pools
 (define-public (initialize-default-pools)
   (begin
