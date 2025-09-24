@@ -479,7 +479,6 @@
     (ok true)
   )
 )
-
 ;; Withdrawal Functions
 (define-public (withdraw-funds (amount uint))
   (let (
